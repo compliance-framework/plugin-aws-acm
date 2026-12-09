@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.5](https://github.com/compliance-framework/plugin-aws-acm/compare/v0.1.4...v0.1.5) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#49](https://github.com/compliance-framework/plugin-aws-acm/issues/49)) ([c390db4](https://github.com/compliance-framework/plugin-aws-acm/commit/c390db4e6840476fc71df098714911c407b66181))
+* **deps:** update aws-sdk-go-v2 monorepo ([#52](https://github.com/compliance-framework/plugin-aws-acm/issues/52)) ([3e084f6](https://github.com/compliance-framework/plugin-aws-acm/commit/3e084f6f728bd8c9e7828c70cef1d4aabb36fe15))
+
 ## [0.1.4](https://github.com/compliance-framework/plugin-aws-acm/compare/v0.1.3...v0.1.4) (2026-12-02)
 
 
