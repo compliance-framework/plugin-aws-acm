@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.5](https://github.com/compliance-framework/plugin-aws-acm/compare/v0.1.4...v0.1.5) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** bump agent to v0.10.0 ([#56](https://github.com/compliance-framework/plugin-aws-acm/issues/56)) ([437772d](https://github.com/compliance-framework/plugin-aws-acm/commit/437772ded2202694366816f73816c153075db52b))
+* **deps:** update aws-sdk-go-v2 monorepo ([#49](https://github.com/compliance-framework/plugin-aws-acm/issues/49)) ([c390db4](https://github.com/compliance-framework/plugin-aws-acm/commit/c390db4e6840476fc71df098714911c407b66181))
+* **deps:** update aws-sdk-go-v2 monorepo ([#52](https://github.com/compliance-framework/plugin-aws-acm/issues/52)) ([3e084f6](https://github.com/compliance-framework/plugin-aws-acm/commit/3e084f6f728bd8c9e7828c70cef1d4aabb36fe15))
+* **deps:** update aws-sdk-go-v2 monorepo ([#54](https://github.com/compliance-framework/plugin-aws-acm/issues/54)) ([a4fa5b4](https://github.com/compliance-framework/plugin-aws-acm/commit/a4fa5b4f9d824032c3beb0e0f7e3f6039fde5af1))
+* **deps:** update aws-sdk-go-v2 monorepo ([#55](https://github.com/compliance-framework/plugin-aws-acm/issues/55)) ([88ec9fe](https://github.com/compliance-framework/plugin-aws-acm/commit/88ec9fe7b784b0fbaf2d0e688776912ca59c1369))
+* **deps:** update aws-sdk-go-v2 monorepo ([#57](https://github.com/compliance-framework/plugin-aws-acm/issues/57)) ([0827a74](https://github.com/compliance-framework/plugin-aws-acm/commit/0827a74efe764eae88c9e82956df1402481a8bdc))
+* **deps:** update aws-sdk-go-v2 monorepo ([#59](https://github.com/compliance-framework/plugin-aws-acm/issues/59)) ([1af3425](https://github.com/compliance-framework/plugin-aws-acm/commit/1af3425b8de9b5eec4e1a4cdf58ec665e57fb65d))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/acm to v1.56.0 ([#58](https://github.com/compliance-framework/plugin-aws-acm/issues/58)) ([5b6c775](https://github.com/compliance-framework/plugin-aws-acm/commit/5b6c775c8a239ad260a187781bda4c4a4fa347fa))
+* **deps:** update security fixes (gomod) [security] ([#53](https://github.com/compliance-framework/plugin-aws-acm/issues/53)) ([2d66c6d](https://github.com/compliance-framework/plugin-aws-acm/commit/2d66c6d0b0826c7bef2ac722fbea64bc01a6f9be))
+
 ## [0.1.4](https://github.com/compliance-framework/plugin-aws-acm/compare/v0.1.3...v0.1.4) (2026-12-02)
 
 
